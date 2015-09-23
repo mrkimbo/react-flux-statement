@@ -1,4 +1,4 @@
-# Sky Statement Test
+# Statement Test
 
 First outing using React and Flux. 
 Consumes a json data source and displays the information within a series of view components.
