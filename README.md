@@ -1,6 +1,8 @@
 # Sky Statement Test
 
-About: Blah blah blah
+First outing using React and Flux. 
+Consumes a json data source and displays the information within a series of view components.
+
 
 ## Installation
 #### Install gulp and browserify globally:
